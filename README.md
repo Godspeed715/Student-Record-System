@@ -7,7 +7,7 @@ The Student Record System is a Java application for keeping student information 
 Before you begin, make sure you have:
 
 - A computer running Windows, macOS, or Linux
-- Java Development Kit (JDK) 17 or newer
+- Java Development Kit (JDK) 25 or newer
 - A Java code editor, such as Visual Studio Code or IntelliJ IDEA
 - Internet access for the first setup, so Maven can download the project’s supporting files
 
@@ -23,7 +23,7 @@ Open the terminal or Command Prompt and enter:
 java -version
 ```
 
-The result should show Java 17 or newer. If Java is missing or too old, install JDK 17 or a newer version before continuing.
+The result should show Java 25 or newer. If Java is missing or too old, install JDK 25 or a newer version before continuing.
 
 ### Step 2: Download the project
 
@@ -79,9 +79,27 @@ Maven will prepare the project and show whether the build succeeded. The first b
 
 ### Step 6: Start the application
 
-After Maven has finished, open the project in your code editor and use its Run button to start the application’s main program. If you are unsure which file to run, look for the Java file named `Main` or ask the project owner which one starts the application.
+You can start the application from the terminal using the Maven wrapper. Run the command for your computer from inside the project folder:
 
-To stop a program running in the terminal, press `Ctrl + C`.
+**Windows:**
+
+```bash
+mvnw.cmd compile exec:java -Dexec.mainClass=org.example.Main
+```
+
+**macOS or Linux:**
+
+```bash
+./mvnw compile exec:java -Dexec.mainClass=org.example.Main
+```
+
+If Maven is installed separately and you do not have the wrapper, use:
+
+```bash
+mvn compile exec:java -Dexec.mainClass=org.example.Main
+```
+
+The first run may take a little longer while Maven downloads what it needs. To exit the application, press `Ctrl + C` in the terminal.
 
 ## If you need help
 
