@@ -1,97 +1,88 @@
 # Student Record System
 
-The Student Record System is a simple Java application for keeping student information organized in one place.
+The Student Record System is a Java application for keeping student information organized in one place.
 
-## What you will need
+## System requirements
 
-Before starting, make sure your computer has:
+Before you begin, make sure you have:
 
 - A computer running Windows, macOS, or Linux
 - Java Development Kit (JDK) 17 or newer
-- Git, used to download the project
 - A Java code editor, such as Visual Studio Code or IntelliJ IDEA
-- Internet access
+- Internet access for the first setup, so Maven can download the project’s supporting files
 
-You do not need to be a programmer to start using the project, but some basic familiarity with opening a terminal will be helpful.
+This project uses Maven. Maven takes care of preparing the project and getting the extra files it needs.
 
-## Check that Java is installed
+## Setup
 
-Open your terminal or command prompt and run:
+### Step 1: Install Java
+
+Open the terminal or Command Prompt and enter:
 
 ```bash
 java -version
 ```
 
-If Java is installed, it will show the version number. The version should be 17 or newer.
+The result should show Java 17 or newer. If Java is missing or too old, install JDK 17 or a newer version before continuing.
 
-If Java is not installed, download JDK 17 or a newer LTS release from a trusted Java provider.
+### Step 2: Download the project
 
-## Download the project
-
-Open a terminal and run:
+Open the terminal or Command Prompt and enter:
 
 ```bash
 git clone https://github.com/Godspeed715/Student-Record-System.git
 ```
 
-Move into the project folder:
+This downloads the project into a folder on your computer.
+
+### Step 3: Open the project folder
+
+Enter:
 
 ```bash
 cd Student-Record-System
 ```
 
-## Set up the project
+Then open this folder in Visual Studio Code or IntelliJ IDEA.
 
-1. Open the project folder in Visual Studio Code or IntelliJ IDEA.
-2. Allow the editor to find and configure Java.
-3. Make sure the editor is using JDK 17 or newer.
-4. If the project uses Maven or Gradle, open the project from its build file and let the editor download its dependencies.
+### Step 4: Let Maven prepare the project
 
-## Run the application
+Find the file named `pom.xml` in the project folder. This file tells Maven how to prepare the application.
 
-In a terminal inside the project folder, try:
+- In IntelliJ IDEA, open the project folder and choose to load or import it as a Maven project if asked.
+- In Visual Studio Code, open the folder and allow its Java tools to import the Maven project if prompted.
+- Keep the internet connection on while Maven downloads the files it needs. This may take a little while the first time.
 
-```bash
-javac *.java
-java Main
-```
+### Step 5: Build the project
 
-If the application uses a build tool, use one of these instead:
+If the project folder contains a file named `mvnw` (or `mvnw.cmd` on Windows), use the matching command below from inside the project folder:
 
-### Maven
+**Windows:**
 
 ```bash
-mvn clean compile
-mvn spring-boot:run
+mvnw.cmd clean package
 ```
 
-### Gradle
+**macOS or Linux:**
 
 ```bash
-./gradlew run
+./mvnw clean package
 ```
 
-On Windows, you may need to use:
+If there is no `mvnw` file, use this command instead (Maven must be installed on your computer):
 
 ```bash
-grads.bat run
+mvn clean package
 ```
 
-If these commands do not match the project yet, open the project in your Java editor and run the class that contains the `main` method.
+Maven will prepare the project and show whether the build succeeded. The first build may take a few minutes.
 
-## Using the application
+### Step 6: Start the application
 
-Follow the on-screen instructions to add, view, update, or manage student records. Keep the terminal open while the application is running.
+After Maven has finished, open the project in your code editor and use its Run button to start the application’s main program. If you are unsure which file to run, look for the Java file named `Main` or ask the project owner which one starts the application.
 
-To stop the application, press `Ctrl + C` in the terminal.
+To stop a program running in the terminal, press `Ctrl + C`.
 
-## Getting help
+## If you need help
 
-If something does not work:
-
-1. Confirm that Java 17 or newer is installed.
-2. Confirm that you are inside the project folder.
-3. Look at the error shown in the terminal.
-4. Make sure all project files are downloaded.
-
-You can also open an issue on the project's GitHub page with a description of the problem and the steps you followed.
+If setup does not work, check that Java is installed, that you opened the `Student-Record-System` folder, and that your internet connection is working. If an error appears, share its message when asking for help.
