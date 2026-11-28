@@ -79,7 +79,17 @@ Maven will prepare the project and show whether the build succeeded. The first b
 
 ### Step 6: Start the application
 
-You can start the application from the terminal using the Maven wrapper. Run the command for your computer from inside the project folder:
+You can start the application using your code editor, or from the terminal.
+
+**Option 1: Run it in IntelliJ IDEA or Visual Studio Code**
+
+Open `src/main/java/org/example/Main.java` and click the Run button (the small play icon) near the `main` method. If your editor asks, allow it to use the project's Java 25 setup and Maven dependencies.
+
+**OR**
+
+**Option 2: Run it from the terminal**
+
+From inside the project folder, use the command for your computer:
 
 **Windows:**
 
